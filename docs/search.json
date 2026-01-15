@@ -11,13 +11,41 @@
     "href": "aboutme.html",
     "title": "About me",
     "section": "",
-    "text": "Add some text and a figure describing myself.\nFor details, see the instructions."
+    "text": "Photo of me\n\n\nHi everyone! My name is Sherin Joshua, and I am a second-year Master of Public Health (MPH) student in Epidemiology at the University of Georgia College of Public Health. I come from a dentistry background and completed my Bachelor of Dental Surgery (BDS) from Nair Hospital Dental College, Mumbai, India.\nI am currently in the second semester of my second year and am also interning with the Georgia Department of Public Health (GDPH) as a Public Health Oral Health Intern. At GDPH, I will be working with Dr. Elizabeth Lewis, DDS, MPH on the Basic Screening Survey (BSS) project among third graders across the state of Georgia. Analyzing trends in preventive service utilization, along with socioeconomic and demographic factors, and understanding gaps in resource allocation are some of the key goals of this project. I will be contributing to the data analysis stage, where I think this course can be especially helpful.\nAn interesting fact about me is that I am a huge movie enthusiast. So if you have any movie recommendations; especially ones that spark conversations about society, class divide, or systemic injustice, I would love them."
+  },
+  {
+    "objectID": "aboutme.html#introduction",
+    "href": "aboutme.html#introduction",
+    "title": "About me",
+    "section": "",
+    "text": "Photo of me\n\n\nHi everyone! My name is Sherin Joshua, and I am a second-year Master of Public Health (MPH) student in Epidemiology at the University of Georgia College of Public Health. I come from a dentistry background and completed my Bachelor of Dental Surgery (BDS) from Nair Hospital Dental College, Mumbai, India.\nI am currently in the second semester of my second year and am also interning with the Georgia Department of Public Health (GDPH) as a Public Health Oral Health Intern. At GDPH, I will be working with Dr. Elizabeth Lewis, DDS, MPH on the Basic Screening Survey (BSS) project among third graders across the state of Georgia. Analyzing trends in preventive service utilization, along with socioeconomic and demographic factors, and understanding gaps in resource allocation are some of the key goals of this project. I will be contributing to the data analysis stage, where I think this course can be especially helpful.\nAn interesting fact about me is that I am a huge movie enthusiast. So if you have any movie recommendations; especially ones that spark conversations about society, class divide, or systemic injustice, I would love them."
+  },
+  {
+    "objectID": "aboutme.html#data-analysis-experience",
+    "href": "aboutme.html#data-analysis-experience",
+    "title": "About me",
+    "section": "Data Analysis Experience",
+    "text": "Data Analysis Experience\nI took ‘Intro to R’ class in my first semester along with BIOS 7010E and BIOS 7020 during my first and second semester of my first year. Other than that, I don’t have much formal training in data analysis."
+  },
+  {
+    "objectID": "aboutme.html#what-i-hope-to-learn-from-this-course",
+    "href": "aboutme.html#what-i-hope-to-learn-from-this-course",
+    "title": "About me",
+    "section": "What I hope to learn from this course",
+    "text": "What I hope to learn from this course\nI hope this course will help me:\n\nStrengthen my data analysis and visualization skills.\nLearn better workflows for reproducible research\nBecome more comfortable with modern statistical and analytical tools\nApply these skills directly to my internship and future research work"
+  },
+  {
+    "objectID": "aboutme.html#something-interesting-i-found-which-is-related-to-data-analysis",
+    "href": "aboutme.html#something-interesting-i-found-which-is-related-to-data-analysis",
+    "title": "About me",
+    "section": "Something interesting I found which is related to data analysis",
+    "text": "Something interesting I found which is related to data analysis\nWhile browsing YouTube for content related to data analysis, I came across this short video created 14 years ago explaining the importance of data visualization in a simple and effective way: https://youtu.be/xekEXM0Vonc?si=MMa0BHicIH6YsCfM"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "My website and data analysis portfolio",
     "section": "",
-    "text": "Feel free to change the text below any way you want 😁!\n\nHello\n\nAnd hello again\nWelcome to my website and data analysis portfolio.\n\nPlease use the Menu Bar above to look around.\nHave fun!"
+    "text": "Hello\nWelcome to my website and data analysis portfolio.\n\nPlease use the Menu Bar above to look around.\nHave fun!"
   }
 ]

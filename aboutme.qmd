@@ -1,7 +1,28 @@
 ---
 title: "About me"
 ---
+## Introduction
+![Photo of me](images/sherin.jpeg)
 
-Add some text and a figure describing myself.
+Hi everyone! My name is Sherin Joshua, and I am a second-year **Master of Public Health (MPH)** student in **Epidemiology** at the **University of Georgia College of Public Health**. I come from a dentistry background and completed my **Bachelor of Dental Surgery (BDS)** from **Nair Hospital Dental College, Mumbai, India**.
 
-For details, see the instructions. 
+I am currently in the second semester of my second year and am also interning with the **Georgia Department of Public Health (GDPH)** as a **Public Health Oral Health Intern**. At GDPH, I will be working with **Dr. Elizabeth Lewis, DDS, MPH** on the **Basic Screening Survey (BSS)** project among third graders across the state of Georgia. Analyzing trends in preventive service utilization, along with socioeconomic and demographic factors, and understanding gaps in resource allocation are some of the key goals of this project. I will be contributing to the **data analysis stage**, where I think this course can be especially helpful.
+
+An interesting fact about me is that I am a huge movie enthusiast. So if you have any movie recommendations; especially ones that spark conversations about society, class divide, or systemic injustice, I would love them.
+
+## Data Analysis Experience
+I took **'Intro to R'** class in my first semester along with **BIOS 7010E** and **BIOS 7020** during my first and second semester of my first year. Other than that, I don't have much formal training in data analysis.
+
+## What I hope to learn from this course
+I hope this course will help me:
+
+- Strengthen my **data analysis** and **visualization** skills.
+
+- Learn **better workflows** for reproducible research
+
+- Become more comfortable with **modern statistical** and **analytical** tools
+
+- Apply these skills directly to my **internship** and **future research** work
+
+## Something interesting I found which is related to data analysis
+While browsing YouTube for content related to data analysis, I came across this short video created 14 years ago explaining the importance of data visualization in a simple and effective way: https://youtu.be/xekEXM0Vonc?si=MMa0BHicIH6YsCfM
